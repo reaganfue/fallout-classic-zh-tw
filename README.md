@@ -4,11 +4,11 @@
 
 | 內容 | 對應版本 | 說明 |
 | --- | --- | --- |
-| 異塵餘生 1 | Steam 1.2，Build 300289 | [術語校訂、相容性與驗證](https://github.com/reaganfue/fallout-classic-zh-tw/blob/zh-tw-publication/docs/fallout-1.md) |
-| 異塵餘生 2 | Steam 1.02d，Build 303136 | [全量校訂、相容性與驗證](https://github.com/reaganfue/fallout-classic-zh-tw/blob/zh-tw-publication/docs/fallout-2.md) |
-| 狗肉切換工具 | 一代部分繁中 Community Edition 組建 | [建置、使用與唯讀驗證](https://github.com/reaganfue/fallout-classic-zh-tw/blob/zh-tw-publication/tools/dogmeat/README.md) |
+| 異塵餘生 1 | Steam 1.2，Build 300289 | [術語校訂、相容性與驗證](docs/fallout-1.md) |
+| 異塵餘生 2 | Steam 1.02d，Build 303136 | [全量校訂、相容性與驗證](docs/fallout-2.md) |
+| 狗肉切換工具 | 一代部分繁中 Community Edition 組建 | [建置、使用與唯讀驗證](tools/dogmeat/README.md) |
 
-[兩代共用術語與來源](https://github.com/reaganfue/fallout-classic-zh-tw/blob/zh-tw-publication/docs/terminology.md) · [回報譯文與參與校訂](https://github.com/reaganfue/fallout-classic-zh-tw/blob/zh-tw-publication/CONTRIBUTING.md)
+[兩代共用術語與來源](docs/terminology.md) · [回報譯文與參與校訂](CONTRIBUTING.md)
 
 ## 取得遊戲與引擎
 
