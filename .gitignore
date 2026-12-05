@@ -1,0 +1,16 @@
+# 本機資源與建置輸出
+/tools/dogmeat/out/
+*.zip
+*.7z
+*.exe
+*.dll
+*.dat
+*.sav
+*.frm
+*.sve
+*.msg
+*.jsonl
+.env
+.env.*
+Thumbs.db
+.DS_Store
